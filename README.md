@@ -1,29 +1,19 @@
-# Welcome to your Lovable project
+# MessWise 
+Mess Food Wastage Prediction Model
 
-This project was built with [Lovable](https://lovable.dev).
+MessWise is a Machine Learning-based food waste prediction system designed to help college messes and canteens reduce food wastage through data-driven decision-making.
 
-## Build with Lovable
+The system analyzes factors such as student attendance, food items, meal types, previous consumption patterns, day of the week, weather conditions, holidays, and examination periods to predict expected food consumption and recommend the optimal quantity of food to prepare.
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+It also provides insights into estimated food wastage, wastage costs, waste percentages, and consumption trends through an interactive dashboard with data visualizations and analytics.
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+**Key Features:**
+- Predicts expected food consumption using Machine Learning.
+- Recommends optimal food preparation quantities.
+- Estimates food wastage and associated costs.
+- Analyzes daily and monthly food consumption patterns.
+- Identifies high-wastage food items and trends.
+- Provides an interactive dashboard for monitoring and visualization.
+- Model Used: Random Forest
 
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
-
-## Built with
-
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
+**Goal:** To minimize food wastage, optimize mess resources, reduce operational costs, and promote sustainable food management in college campuses.
