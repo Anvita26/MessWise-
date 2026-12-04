@@ -1,28 +1,29 @@
-# MessWise-
-Mess Food Wastage Prediction Model
+# Welcome to your Lovable project
 
-MessWise is a Machine Learning-based food waste prediction system designed to help college messes and canteens reduce food wastage through data-driven decision-making.
+This project was built with [Lovable](https://lovable.dev).
 
-The system analyzes factors such as student attendance, food items, meal types, previous consumption patterns, day of the week, weather conditions, holidays, and examination periods to predict expected food consumption and recommend the optimal quantity of food to prepare.
+## Build with Lovable
 
-It also provides insights into estimated food wastage, wastage costs, waste percentages, and consumption trends through an interactive dashboard with data visualizations and analytics.
+Open your project in the [Lovable editor](https://lovable.dev) and keep building.
 
-Goal: To minimize food wastage, optimize mess resources, reduce operational costs, and promote sustainable food management in college campuses.
+- **Ship faster**: describe what you want to build and Lovable handles the code.
+- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
+- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
 
+## Development
 
-Key Features:
+Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
 
--Predicts expected food consumption using Machine Learning.
+```sh
+git clone <this-repository-url>
+cd <repository-name>
+npm i
+npm run dev
+```
 
--Recommends optimal food preparation quantities.
+## Built with
 
--Estimates food wastage and associated costs.
-
--Analyzes daily and monthly food consumption patterns.
-
--Identifies high-wastage food items and trends.
-
--Provides an interactive dashboard for monitoring and visualization.
-
-Model Used: Random Forest 
-
+- TanStack Start
+- TypeScript
+- React
+- Tailwind CSS
